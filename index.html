@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Harvineet Singh — Senior Data & Analytics Engineer</title>
+<title>Harvineet Singh — Data Engineer</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -44,7 +44,6 @@
     overflow-x: hidden;
   }
 
-  /* NAV */
   nav {
     position: fixed;
     top: 0; left: 0; right: 0;
@@ -53,7 +52,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 1.2rem 3.5rem;
-    background: rgba(247,245,240,0.88);
+    background: rgba(247,245,240,0.90);
     backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--border);
   }
@@ -66,17 +65,12 @@
   }
   .nav-links { display: flex; gap: 2.5rem; list-style: none; }
   .nav-links a {
-    font-size: 12px;
-    color: var(--text3);
-    text-decoration: none;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    transition: color 0.2s;
-    font-weight: 400;
+    font-size: 12px; color: var(--text3); text-decoration: none;
+    letter-spacing: 0.08em; text-transform: uppercase; transition: color 0.2s; font-weight: 400;
   }
   .nav-links a:hover { color: var(--sky); }
 
-  /* ============ HERO ============ */
+  /* HERO */
   #hero {
     min-height: 100vh;
     display: flex;
@@ -85,432 +79,304 @@
     position: relative;
     overflow: hidden;
   }
-
-  /* ORGANIC BACKGROUND PAINTING */
-  .hero-canvas {
-    position: absolute;
-    inset: 0;
-    overflow: hidden;
-  }
-  .hero-canvas svg {
-    position: absolute;
-    width: 100%; height: 100%;
-    top: 0; left: 0;
-  }
+  .hero-canvas { position: absolute; inset: 0; overflow: hidden; }
+  .hero-canvas svg { position: absolute; width: 100%; height: 100%; top: 0; left: 0; }
 
   .hero-inner {
     position: relative;
-    max-width: 1080px;
-    margin: 0 auto;
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 5rem;
-    align-items: center;
+    max-width: 1080px; margin: 0 auto; width: 100%;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 5rem; align-items: center;
   }
   @media (max-width: 860px) {
     .hero-inner { grid-template-columns: 1fr; gap: 3rem; }
     #hero { padding: 8rem 1.8rem 4rem; }
   }
 
-  .hero-left {}
-  .hero-eyebrow {
-    display: flex;
-    align-items: center;
-    gap: 0.8rem;
-    margin-bottom: 1.6rem;
-  }
+  .hero-eyebrow { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.6rem; }
   .hero-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--water); }
   .hero-eyebrow-text {
-    font-size: 11px;
-    color: var(--water);
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    font-weight: 500;
+    font-size: 11px; color: var(--water); letter-spacing: 0.12em;
+    text-transform: uppercase; font-weight: 500;
   }
   .hero-name {
     font-family: 'Cormorant Garamond', serif;
     font-size: clamp(3.2rem, 6vw, 5.2rem);
-    font-weight: 300;
-    line-height: 1.0;
-    letter-spacing: -0.01em;
-    color: var(--text);
-    margin-bottom: 0.3rem;
+    font-weight: 300; line-height: 1.0; letter-spacing: -0.01em;
+    color: var(--text); margin-bottom: 0.3rem;
   }
   .hero-role {
     font-family: 'Cormorant Garamond', serif;
     font-size: clamp(1.1rem, 2vw, 1.4rem);
-    font-weight: 400;
-    font-style: italic;
-    color: var(--text3);
-    margin-bottom: 2rem;
-    letter-spacing: 0.02em;
+    font-weight: 400; font-style: italic; color: var(--text3);
+    margin-bottom: 2rem; letter-spacing: 0.02em;
   }
   .hero-value {
-    font-size: 15px;
-    color: var(--text2);
-    line-height: 1.75;
-    max-width: 460px;
-    margin-bottom: 2.5rem;
-    font-weight: 300;
+    font-size: 15px; color: var(--text2); line-height: 1.8;
+    max-width: 460px; margin-bottom: 2rem; font-weight: 300;
   }
   .hero-value strong { color: var(--sky-d); font-weight: 500; }
   .hero-value em { color: var(--water-d); font-style: normal; font-weight: 500; }
 
-  .hero-cta {
-    display: flex;
-    align-items: center;
-    gap: 1.2rem;
-    flex-wrap: wrap;
+  .cert-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2.2rem; }
+  .cert-tag {
+    font-size: 10px; font-weight: 400; padding: 4px 10px;
+    border-radius: 20px; border: 1px solid; letter-spacing: 0.04em;
   }
+  .pill-water { color: var(--water-d); border-color: var(--water-l); background: var(--water-ll); }
+  .pill-sky   { color: var(--sky-d);   border-color: var(--sky-l);   background: var(--sky-ll); }
+  .pill-earth { color: var(--earth-d); border-color: var(--earth-l); background: var(--earth-ll); }
+  .pill-stone { color: #4a5858; border-color: var(--stone-l); background: #f0f3f3; }
+
+  .hero-cta { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
   .btn-primary {
-    display: inline-block;
-    padding: 11px 24px;
-    background: var(--sky);
-    color: #fff;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    text-decoration: none;
-    border-radius: 2px;
-    transition: background 0.2s;
+    display: inline-block; padding: 11px 24px; background: var(--sky);
+    color: #fff; font-size: 12px; font-weight: 500; letter-spacing: 0.06em;
+    text-transform: uppercase; text-decoration: none; border-radius: 2px; transition: background 0.2s;
   }
   .btn-primary:hover { background: var(--sky-d); }
   .btn-ghost {
-    display: inline-block;
-    padding: 11px 24px;
-    border: 1px solid var(--border2);
-    color: var(--text2);
-    font-size: 12px;
-    font-weight: 400;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    text-decoration: none;
-    border-radius: 2px;
-    transition: all 0.2s;
+    display: inline-block; padding: 11px 24px; border: 1px solid var(--border2);
+    color: var(--text2); font-size: 12px; font-weight: 400; letter-spacing: 0.06em;
+    text-transform: uppercase; text-decoration: none; border-radius: 2px; transition: all 0.2s;
   }
   .btn-ghost:hover { border-color: var(--earth); color: var(--earth-d); }
 
-  /* HERO RIGHT — stats */
   .hero-right {
-    display: flex;
-    flex-direction: column;
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
+    display: flex; flex-direction: column; gap: 1px;
+    background: var(--border); border: 1px solid var(--border);
+    border-radius: 8px; overflow: hidden;
   }
   .hero-stat-row {
-    display: flex;
-    align-items: baseline;
-    gap: 1rem;
-    padding: 1.4rem 1.8rem;
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    transition: background 0.2s;
+    display: flex; align-items: baseline; gap: 1rem;
+    padding: 1.4rem 1.8rem; background: var(--surface);
+    border-bottom: 1px solid var(--border); transition: background 0.2s;
   }
   .hero-stat-row:last-child { border-bottom: none; }
   .hero-stat-row:hover { background: var(--sky-ll); }
   .stat-num {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 2.2rem;
-    font-weight: 600;
-    line-height: 1;
-    color: var(--sky-d);
-    min-width: 100px;
+    font-size: 2.2rem; font-weight: 600; line-height: 1; min-width: 100px;
   }
-  .stat-desc {
-    font-size: 13px;
-    color: var(--text2);
-    font-weight: 300;
-    line-height: 1.4;
-  }
+  .stat-desc { font-size: 13px; color: var(--text2); font-weight: 300; line-height: 1.4; }
   .stat-desc strong { font-weight: 500; color: var(--text); display: block; margin-bottom: 2px; }
 
-  /* ============ SECTIONS ============ */
+  /* SECTIONS */
   section { padding: 7rem 3.5rem; }
   .section-inner { max-width: 1080px; margin: 0 auto; }
   .section-label {
-    font-size: 11px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--earth);
-    font-weight: 500;
-    margin-bottom: 0.6rem;
+    font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--earth); font-weight: 500; margin-bottom: 0.6rem;
   }
   .section-title {
     font-family: 'Cormorant Garamond', serif;
     font-size: clamp(1.8rem, 3vw, 2.6rem);
-    font-weight: 300;
-    letter-spacing: -0.01em;
-    color: var(--text);
-    margin-bottom: 3.5rem;
-    line-height: 1.2;
+    font-weight: 300; letter-spacing: -0.01em; color: var(--text);
+    margin-bottom: 0.4rem; line-height: 1.2;
   }
-  .section-divider {
-    width: 40px; height: 1px;
-    background: var(--sand);
-    margin: 0.8rem 0 3.5rem;
+  .section-sub {
+    font-size: 14px; color: var(--text3); font-weight: 300;
+    margin-bottom: 3rem; max-width: 600px; line-height: 1.6;
   }
+  .section-divider { width: 40px; height: 1px; background: var(--sand); margin: 0.8rem 0 2.5rem; }
 
-  /* ============ IMPACT ============ */
-  #impact { background: var(--surface); }
+  /* IDENTITY BANNER */
+  #identity { background: var(--surface); padding: 4rem 3.5rem; }
+  .identity-inner { max-width: 1080px; margin: 0 auto; }
+  .identity-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start;
+  }
+  @media (max-width: 700px) { .identity-grid { grid-template-columns: 1fr; } }
+  .identity-summary {
+    font-size: 16px; color: var(--text2); line-height: 1.85; font-weight: 300;
+  }
+  .identity-summary strong { color: var(--text); font-weight: 500; }
+  .identity-pillars { display: flex; flex-direction: column; gap: 1px; background: var(--border); border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+  .pillar {
+    background: var(--surface); padding: 1.1rem 1.5rem;
+    border-bottom: 1px solid var(--border); transition: background 0.2s;
+  }
+  .pillar:last-child { border-bottom: none; }
+  .pillar:hover { background: var(--water-ll); }
+  .pillar-label { font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--water-d); font-weight: 500; margin-bottom: 3px; }
+  .pillar-text { font-size: 13px; color: var(--text2); font-weight: 300; }
+
+  /* IMPACT */
+  #impact { background: var(--bg); }
+  .impact-note {
+    font-size: 12px; color: var(--text3); font-style: italic;
+    margin-bottom: 2rem; font-weight: 300;
+    padding: 10px 14px; background: var(--earth-ll);
+    border-left: 2px solid var(--earth); border-radius: 0 4px 4px 0;
+    display: inline-block;
+  }
   .metrics-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    margin-bottom: 3rem;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 1px; background: var(--border);
+    border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 1rem;
   }
   @media (max-width: 760px) { .metrics-grid { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 480px) { .metrics-grid { grid-template-columns: 1fr; } }
   .metric-cell {
-    background: var(--surface);
-    padding: 2rem 1.8rem;
-    position: relative;
-    transition: background 0.2s;
+    background: var(--surface); padding: 2rem 1.8rem;
+    position: relative; transition: background 0.2s;
   }
   .metric-cell:hover { background: var(--sky-ll); }
-  .metric-accent {
-    width: 24px; height: 2px;
-    border-radius: 1px;
-    margin-bottom: 1rem;
-  }
+  .metric-accent { width: 24px; height: 2px; border-radius: 1px; margin-bottom: 1rem; }
   .metric-num {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 2.6rem;
-    font-weight: 600;
-    line-height: 1;
-    margin-bottom: 0.5rem;
+    font-size: 2.6rem; font-weight: 600; line-height: 1; margin-bottom: 0.4rem;
   }
-  .metric-label {
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--text);
-    margin-bottom: 0.3rem;
+  .metric-ownership {
+    font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase;
+    font-weight: 500; margin-bottom: 0.4rem; display: flex; align-items: center; gap: 5px;
   }
+  .ownership-dot { width: 5px; height: 5px; border-radius: 50%; display: inline-block; }
+  .metric-label { font-size: 13px; font-weight: 500; color: var(--text); margin-bottom: 0.3rem; }
   .metric-sub { font-size: 12px; color: var(--text3); line-height: 1.5; font-weight: 300; }
-  .sky-num { color: var(--sky-d); }
-  .water-num { color: var(--water-d); }
-  .earth-num { color: var(--earth-d); }
-  .sky-bar { background: var(--sky); }
-  .water-bar { background: var(--water); }
-  .earth-bar { background: var(--earth); }
-  .stone-bar { background: var(--stone); }
+  .sky-num { color: var(--sky-d); } .water-num { color: var(--water-d); } .earth-num { color: var(--earth-d); }
+  .sky-bar { background: var(--sky); } .water-bar { background: var(--water); }
+  .earth-bar { background: var(--earth); } .stone-bar { background: var(--stone); }
 
-  /* ============ CASE STUDIES ============ */
-  #casestudies { background: var(--bg); }
+  /* CASE STUDIES */
+  #casestudies { background: var(--bg2); }
   .case-study {
-    margin-bottom: 3rem;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    overflow: hidden;
-    background: var(--surface);
+    margin-bottom: 2.5rem; border: 1px solid var(--border);
+    border-radius: 10px; overflow: hidden; background: var(--surface);
     transition: border-color 0.25s;
   }
   .case-study:hover { border-color: var(--border2); }
-
   .cs-top {
-    display: grid;
-    grid-template-columns: auto 1fr auto;
-    align-items: start;
-    gap: 1.5rem;
-    padding: 2rem 2.5rem;
-    border-bottom: 1px solid var(--border);
-    flex-wrap: wrap;
+    display: grid; grid-template-columns: auto 1fr auto;
+    align-items: start; gap: 1.5rem;
+    padding: 2rem 2.5rem; border-bottom: 1px solid var(--border); flex-wrap: wrap;
   }
-  @media (max-width: 700px) { .cs-top { grid-template-columns: 1fr; } }
-
+  @media (max-width: 700px) { .cs-top { grid-template-columns: 1fr; } .cs-top .cs-index { display: none; } }
   .cs-index {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 3rem;
-    font-weight: 300;
-    color: var(--bg3);
-    line-height: 1;
-    user-select: none;
-    padding-top: 2px;
+    font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 300;
+    color: var(--bg3); line-height: 1; user-select: none; padding-top: 2px;
   }
-  .cs-header-mid {}
   .cs-tag {
-    display: inline-block;
-    font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    padding: 3px 10px;
-    border-radius: 2px;
-    margin-bottom: 0.7rem;
+    display: inline-block; font-size: 10px; font-weight: 500;
+    letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 10px;
+    border-radius: 2px; margin-bottom: 0.7rem;
   }
+  .tag-sky { color: var(--sky-d); background: var(--sky-ll); }
+  .tag-water { color: var(--water-d); background: var(--water-ll); }
+  .tag-earth { color: var(--earth-d); background: var(--earth-ll); }
   .cs-title {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.55rem;
-    font-weight: 400;
-    color: var(--text);
-    line-height: 1.25;
-    margin-bottom: 0.3rem;
+    font-family: 'Cormorant Garamond', serif; font-size: 1.55rem; font-weight: 400;
+    color: var(--text); line-height: 1.25; margin-bottom: 0.3rem;
   }
   .cs-subtitle { font-size: 12px; color: var(--text3); font-weight: 300; }
   .cs-kpis { display: flex; gap: 2rem; align-items: flex-start; }
   .cs-kpi { text-align: right; }
   .cs-kpi-num {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.9rem;
-    font-weight: 600;
-    line-height: 1;
+    font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; font-weight: 600; line-height: 1;
   }
   .cs-kpi-label { font-size: 10px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 400; }
 
-  .cs-body {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+  .cs-body { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
   @media (max-width: 700px) { .cs-body { grid-template-columns: 1fr; } }
-  .cs-col {
-    padding: 1.8rem 2rem;
-    border-right: 1px solid var(--border);
-  }
+  .cs-col { padding: 1.8rem 2rem; border-right: 1px solid var(--border); }
   .cs-col:last-child { border-right: none; }
   .cs-col-label {
-    font-size: 10px;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--text3);
-    font-weight: 500;
-    margin-bottom: 0.8rem;
+    font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--text3); font-weight: 500; margin-bottom: 0.8rem;
   }
-  .cs-col-text { font-size: 13px; color: var(--text2); line-height: 1.7; font-weight: 300; }
-  .tech-pills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    margin-top: 0.9rem;
-  }
+  .cs-col-text { font-size: 13px; color: var(--text2); line-height: 1.75; font-weight: 300; }
+  .cs-col-text strong { color: var(--text); font-weight: 500; }
+
+  .tech-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.9rem; }
   .pill {
-    font-size: 10px;
-    font-weight: 400;
-    padding: 3px 9px;
-    border-radius: 20px;
-    border: 1px solid;
-    letter-spacing: 0.04em;
+    font-size: 10px; font-weight: 400; padding: 3px 9px;
+    border-radius: 20px; border: 1px solid; letter-spacing: 0.04em;
   }
-  .pill-sky   { color: var(--sky-d); border-color: var(--sky-l); background: var(--sky-ll); }
-  .pill-water { color: var(--water-d); border-color: var(--water-l); background: var(--water-ll); }
-  .pill-earth { color: var(--earth-d); border-color: var(--earth-l); background: var(--earth-ll); }
-  .pill-stone { color: #4a5858; border-color: var(--stone-l); background: #f0f3f3; }
 
-  /* sky/water/earth tag variants */
-  .tag-sky   { color: var(--sky-d); background: var(--sky-ll); }
-  .tag-water { color: var(--water-d); background: var(--water-ll); }
-  .tag-earth { color: var(--earth-d); background: var(--earth-ll); }
+  /* WALMART CARD */
+  .walmart-card {
+    border: 1px solid var(--border); border-radius: 10px;
+    background: var(--surface); overflow: hidden; margin-top: 2.5rem;
+  }
+  .walmart-header {
+    padding: 1.8rem 2.5rem; border-bottom: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem;
+  }
+  .walmart-title {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.4rem;
+    font-weight: 400; color: var(--text);
+  }
+  .walmart-subtitle { font-size: 12px; color: var(--text3); font-weight: 300; margin-top: 3px; }
+  .walmart-note {
+    font-size: 11px; color: var(--stone); font-style: italic; font-weight: 300;
+    max-width: 320px; line-height: 1.5; text-align: right;
+  }
+  .walmart-body { padding: 1.8rem 2.5rem; }
+  .walmart-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.9rem; }
+  .walmart-bullets li {
+    font-size: 13px; color: var(--text2); font-weight: 300; line-height: 1.65;
+    padding-left: 1.2rem; position: relative;
+  }
+  .walmart-bullets li::before {
+    content: ''; position: absolute; left: 0; top: 9px;
+    width: 4px; height: 4px; border-radius: 50%; background: var(--stone);
+  }
+  .walmart-bullets li strong { color: var(--text); font-weight: 500; }
 
-  /* ============ TECH STACK ============ */
-  #techstack { background: var(--bg2); }
-  .stack-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 1.5rem;
-  }
-  .stack-cat {
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    background: var(--surface);
-  }
+  /* TECH STACK */
+  #techstack { background: var(--surface); }
+  .stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem; }
+  .stack-cat { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--bg); }
   .stack-cat-header {
-    padding: 0.9rem 1.3rem;
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
+    padding: 0.9rem 1.3rem; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 0.6rem;
   }
-  .stack-cat-stripe {
-    width: 3px; height: 16px;
-    border-radius: 2px;
-    flex-shrink: 0;
-  }
-  .stack-cat-name {
-    font-size: 11px;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-  }
-  .stack-items {
-    padding: 1rem 1.2rem;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem;
-  }
+  .stack-cat-stripe { width: 3px; height: 16px; border-radius: 2px; flex-shrink: 0; }
+  .stack-cat-name { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; }
+  .stack-items { padding: 1rem 1.2rem; display: flex; flex-wrap: wrap; gap: 0.45rem; }
   .stack-item {
-    font-size: 12px;
-    padding: 4px 10px;
-    border-radius: 4px;
-    border: 1px solid var(--border);
-    background: var(--bg);
-    color: var(--text2);
-    font-weight: 300;
-    transition: all 0.15s;
-    cursor: default;
+    font-size: 12px; padding: 4px 10px; border-radius: 4px;
+    border: 1px solid var(--border); background: var(--surface);
+    color: var(--text2); font-weight: 300; transition: all 0.15s; cursor: default;
+  }
+  .stack-item:hover { border-color: var(--sky-l); color: var(--sky-d); background: var(--sky-ll); }
+
+  /* KEYWORDS — ATS section */
+  #keywords { background: var(--bg2); padding: 4rem 3.5rem; }
+  .kw-inner { max-width: 1080px; margin: 0 auto; }
+  .kw-grid { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .kw-tag {
+    font-size: 12px; padding: 5px 12px; border-radius: 4px;
+    border: 1px solid var(--border2); color: var(--text2);
+    background: var(--surface); font-weight: 300;
   }
 
-  /* FOOTER */
   footer {
-    padding: 2.5rem 3.5rem;
-    border-top: 1px solid var(--border);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 1rem;
-    background: var(--surface);
+    padding: 2.5rem 3.5rem; border-top: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 1rem; background: var(--surface);
   }
   .footer-l { font-size: 12px; color: var(--text3); font-weight: 300; }
   .footer-links { display: flex; gap: 1.8rem; }
   .footer-links a {
-    font-size: 12px;
-    color: var(--text3);
-    text-decoration: none;
-    font-weight: 400;
-    transition: color 0.2s;
-    letter-spacing: 0.04em;
+    font-size: 12px; color: var(--text3); text-decoration: none;
+    font-weight: 400; transition: color 0.2s; letter-spacing: 0.04em;
   }
   .footer-links a:hover { color: var(--sky); }
 
-  /* CERT TAGS */
-  .cert-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 2.2rem;
-  }
-  .cert-tag {
-    font-size: 10px;
-    font-weight: 400;
-    padding: 4px 10px;
-    border-radius: 20px;
-    border: 1px solid;
-    letter-spacing: 0.04em;
-  }
-
-  /* FADE IN */
-  .fade-up {
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.65s ease, transform 0.65s ease;
-  }
-  .fade-up.visible { opacity: 1; transform: none; }
+  .fade-up { opacity: 1; transform: none; transition: opacity 0.65s ease, transform 0.65s ease; }
+  .js-loaded .fade-up { opacity: 0; transform: translateY(20px); }
+  .js-loaded .fade-up.visible { opacity: 1; transform: none; }
+  .js-ready .fade-up { opacity: 0; transform: translateY(20px); }
+  .js-ready .fade-up.visible { opacity: 1; transform: none; }
 
   @media (max-width: 700px) {
     nav { padding: 1rem 1.5rem; }
     .nav-links { display: none; }
     section { padding: 5rem 1.5rem; }
+    #identity, #keywords { padding: 3rem 1.5rem; }
     footer { padding: 2rem 1.5rem; }
-    .cs-top { padding: 1.5rem; }
-    .cs-col { padding: 1.3rem 1.5rem; }
+    .cs-top, .cs-col { padding: 1.3rem 1.5rem; }
+    .walmart-header, .walmart-body { padding: 1.3rem 1.5rem; }
   }
 </style>
 </head>
@@ -519,178 +385,216 @@
 <nav>
   <div class="nav-logo">Harvineet Singh</div>
   <ul class="nav-links">
+    <li><a href="#identity">About</a></li>
     <li><a href="#impact">Impact</a></li>
     <li><a href="#casestudies">Work</a></li>
     <li><a href="#techstack">Stack</a></li>
-    <li><a href="mailto:harvineetghai@gmail.com">Contact</a></li>
+    <li><a href="mailto:harvineetsghai@gmail.com">Contact</a></li>
   </ul>
 </nav>
 
-<!-- ===== HERO ===== -->
+<!-- HERO -->
 <section id="hero">
   <div class="hero-canvas">
     <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <radialGradient id="skyGrad" cx="75%" cy="20%" r="55%">
+        <radialGradient id="sg" cx="75%" cy="20%" r="55%">
           <stop offset="0%" stop-color="#C8DFF2" stop-opacity="0.55"/>
           <stop offset="100%" stop-color="#C8DFF2" stop-opacity="0"/>
         </radialGradient>
-        <radialGradient id="waterGrad" cx="15%" cy="85%" r="50%">
+        <radialGradient id="wg" cx="15%" cy="85%" r="50%">
           <stop offset="0%" stop-color="#A8D5CC" stop-opacity="0.45"/>
           <stop offset="100%" stop-color="#A8D5CC" stop-opacity="0"/>
         </radialGradient>
-        <radialGradient id="earthGrad" cx="50%" cy="55%" r="40%">
-          <stop offset="0%" stop-color="#D9C8A8" stop-opacity="0.30"/>
+        <radialGradient id="eg" cx="50%" cy="55%" r="40%">
+          <stop offset="0%" stop-color="#D9C8A8" stop-opacity="0.28"/>
           <stop offset="100%" stop-color="#D9C8A8" stop-opacity="0"/>
         </radialGradient>
       </defs>
-      <rect width="1440" height="900" fill="url(#skyGrad)"/>
-      <rect width="1440" height="900" fill="url(#waterGrad)"/>
-      <rect width="1440" height="900" fill="url(#earthGrad)"/>
-      <!-- Organic horizon shapes -->
+      <rect width="1440" height="900" fill="url(#sg)"/>
+      <rect width="1440" height="900" fill="url(#wg)"/>
+      <rect width="1440" height="900" fill="url(#eg)"/>
       <ellipse cx="1200" cy="160" rx="380" ry="240" fill="#B8D4EC" fill-opacity="0.18"/>
       <ellipse cx="100" cy="780" rx="340" ry="200" fill="#8FBFB8" fill-opacity="0.18"/>
-      <ellipse cx="720" cy="500" rx="500" ry="280" fill="#C8B898" fill-opacity="0.10"/>
-      <!-- Horizon line suggestion -->
       <path d="M0 560 Q360 520 720 545 Q1080 570 1440 535 L1440 900 L0 900 Z" fill="#C5D8D5" fill-opacity="0.10"/>
-      <!-- Distant mountain silhouette -->
-      <path d="M0 620 Q120 560 240 580 Q340 540 440 555 Q540 510 640 530 Q740 500 840 520 Q940 490 1040 510 Q1140 470 1240 500 Q1340 480 1440 495 L1440 660 Q1200 630 960 650 Q720 670 480 655 Q240 640 0 660 Z" fill="#9BB8B5" fill-opacity="0.12"/>
-      <!-- Subtle grid overlay, very faint -->
-      <line x1="0" y1="450" x2="1440" y2="450" stroke="#6A8E8A" stroke-opacity="0.05" stroke-width="0.5"/>
-      <line x1="720" y1="0" x2="720" y2="900" stroke="#6A8E8A" stroke-opacity="0.04" stroke-width="0.5"/>
+      <path d="M0 620 Q240 565 480 580 Q720 540 960 560 Q1200 520 1440 545 L1440 680 Q1100 650 720 665 Q360 680 0 665 Z" fill="#9BB8B5" fill-opacity="0.10"/>
     </svg>
   </div>
-
   <div class="hero-inner">
     <div class="hero-left">
       <div class="hero-eyebrow fade-up">
         <div class="hero-dot"></div>
-        <span class="hero-eyebrow-text">Available · Vancouver, BC</span>
+        <span class="hero-eyebrow-text">Open to opportunities · Vancouver, BC</span>
       </div>
       <h1 class="hero-name fade-up">Harvineet<br>Singh</h1>
-      <p class="hero-role fade-up">Senior Data &amp; Analytics Engineer</p>
+      <p class="hero-role fade-up">Data Engineer · 5+ Years</p>
       <div class="cert-row fade-up">
         <span class="cert-tag pill-water">Databricks Lakehouse</span>
         <span class="cert-tag pill-water">Databricks Gen AI</span>
-        <span class="cert-tag pill-sky">AWS · In Progress</span>
-        <span class="cert-tag pill-earth">Anthropic AI · In Progress</span>
+        <span class="cert-tag pill-sky">AWS Data Engineering · In Progress</span>
+        <span class="cert-tag pill-earth">Anthropic AI Fluency · In Progress</span>
       </div>
       <p class="hero-value fade-up">
-        I build the infrastructure that turns <strong>500TB+ of distributed data</strong> into clarity for global enterprises — architecting cloud pipelines across APAC, LATAM, and EMEA that make every business decision <em>faster, more trusted, and more precise</em>.
+        I design and own <strong>ETL pipelines, data lake architectures, and BI systems</strong> that give global enterprises a single, trusted view of their data — building on AWS, Azure, and Databricks with <em>Python, SQL, and Spark</em> at the core.
       </p>
       <div class="hero-cta fade-up">
-        <a href="mailto:harvineetghai@gmail.com" class="btn-primary">Get in touch</a>
+        <a href="mailto:harvineetsghai@gmail.com" class="btn-primary">Get in touch</a>
         <a href="https://linkedin.com/in/harvineetsingh" class="btn-ghost" target="_blank">LinkedIn</a>
       </div>
     </div>
-
     <div class="hero-right fade-up">
       <div class="hero-stat-row">
         <span class="stat-num" style="color: var(--sky-d);">500TB+</span>
-        <div class="stat-desc"><strong>Monthly data throughput</strong>Azure–AWS ETL pipelines processing global pharma datasets</div>
+        <div class="stat-desc"><strong>Pipeline throughput I architected</strong>Designed and owned Azure–AWS ETL pipelines at ZS Associates</div>
       </div>
       <div class="hero-stat-row">
         <span class="stat-num" style="color: var(--water-d);">+20%</span>
-        <div class="stat-desc"><strong>Product adoption uplift</strong>Pricing models across 3 continents driving measurable growth</div>
+        <div class="stat-desc"><strong>Product adoption I contributed to</strong>Pricing models I built across APAC, LATAM, EMEA</div>
       </div>
       <div class="hero-stat-row">
         <span class="stat-num" style="color: var(--earth-d);">3×</span>
-        <div class="stat-desc"><strong>Pipeline performance</strong>Real-time architecture boost at Infosys, replacing manual flows</div>
+        <div class="stat-desc"><strong>Performance gain I delivered</strong>Real-time pipeline architecture built at Infosys</div>
       </div>
       <div class="hero-stat-row">
         <span class="stat-num" style="color: var(--sky-d);">20</span>
-        <div class="stat-desc"><strong>Countries onboarded</strong>Global Commercial Data Lake — standardised across 20 markets</div>
+        <div class="stat-desc"><strong>Countries I onboarded</strong>Data standardisation across 20 markets in Global Data Lake</div>
       </div>
       <div class="hero-stat-row">
-        <span class="stat-num" style="color: var(--stone);">5+</span>
-        <div class="stat-desc"><strong>Years in data engineering</strong>ZS Associates · Infosys · GlobalLogic · Northeastern</div>
+        <span class="stat-num" style="color: var(--stone);">3</span>
+        <div class="stat-desc"><strong>Global regions I supported</strong>Cross-regional data templates for APAC · LATAM · EMEA</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== IMPACT DASHBOARD ===== -->
+<!-- IDENTITY -->
+<section id="identity" style="padding: 5rem 3.5rem;">
+  <div class="section-inner">
+    <p class="section-label fade-up">Who I am</p>
+    <div class="section-divider fade-up"></div>
+    <div class="identity-grid fade-up">
+      <div>
+        <p class="identity-summary">
+          <strong>Data Engineer</strong> with 5+ years building scalable ETL/ELT pipelines, cloud data platforms, and analytics infrastructure using Python, SQL, and Spark. I've owned data architecture decisions across global pharma and retail — designing batch and streaming systems that go from raw ingestion to trusted, business-ready datasets.
+          <br><br>
+          My work spans the full data engineering lifecycle: schema design, orchestration, data quality frameworks, dimensional modeling, and self-service BI — with a consistent focus on making data <strong>reliable, reproducible, and actionable</strong> for the teams that depend on it.
+        </p>
+      </div>
+      <div class="identity-pillars">
+        <div class="pillar">
+          <div class="pillar-label">Core Identity</div>
+          <div class="pillar-text">Data Engineer — ETL/ELT pipelines, data lake & warehouse design, orchestration</div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-label">Domain Experience</div>
+          <div class="pillar-text">Global pharma (ZS Associates), retail operations (Walmart Canada), enterprise analytics (Infosys)</div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-label">Cloud Depth</div>
+          <div class="pillar-text">AWS (S3, Redshift, Glue, Lambda, EC2) · Azure · GCP · Databricks Lakehouse</div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-label">What I Own</div>
+          <div class="pillar-text">Pipeline architecture, data quality frameworks, schema design, orchestration logic, BI delivery</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
 <section id="impact">
   <div class="section-inner">
-    <p class="section-label fade-up">01 — Impact</p>
-    <h2 class="section-title fade-up">Outcomes, not outputs.</h2>
+    <p class="section-label fade-up">02 — Impact</p>
+    <h2 class="section-title fade-up">Numbers I can stand behind.</h2>
     <div class="section-divider fade-up"></div>
+    <p class="impact-note fade-up">Each metric below reflects work I directly owned or was a named contributor to — not team-level aggregates.</p>
     <div class="metrics-grid fade-up">
+
       <div class="metric-cell">
         <div class="metric-accent sky-bar"></div>
         <div class="metric-num sky-num">500TB+</div>
-        <div class="metric-label">Monthly Data Throughput</div>
-        <div class="metric-sub">Azure–AWS ETL pipelines built at ZS Associates, serving global pharma clients with validated, analytics-ready data</div>
+        <div class="metric-ownership" style="color: var(--sky-d);"><span class="ownership-dot" style="background: var(--sky);"></span>Architected &amp; owned</div>
+        <div class="metric-label">Monthly Pipeline Throughput</div>
+        <div class="metric-sub">Designed the Azure-to-AWS ETL pipeline at ZS Associates — including transformation logic, anomaly detection, and structured validation checks</div>
       </div>
+
       <div class="metric-cell">
         <div class="metric-accent water-bar"></div>
         <div class="metric-num water-num">+20%</div>
+        <div class="metric-ownership" style="color: var(--water-d);"><span class="ownership-dot" style="background: var(--water);"></span>Contributed to</div>
         <div class="metric-label">Product Adoption Uplift</div>
-        <div class="metric-sub">Regression and elasticity pricing models across APAC, LATAM, EMEA surfaced strategic opportunities that moved client revenue</div>
+        <div class="metric-sub">Built regression and elasticity pricing models across APAC, LATAM, EMEA that informed strategic decisions leading to this outcome</div>
       </div>
+
       <div class="metric-cell">
         <div class="metric-accent earth-bar"></div>
         <div class="metric-num earth-num">3×</div>
-        <div class="metric-label">Pipeline Performance</div>
-        <div class="metric-sub">Real-time data architecture at Infosys cut processing latency and replaced manual reporting across cross-functional teams</div>
+        <div class="metric-ownership" style="color: var(--earth-d);"><span class="ownership-dot" style="background: var(--earth);"></span>Delivered</div>
+        <div class="metric-label">Pipeline Performance Gain</div>
+        <div class="metric-sub">Designed real-time data architecture at Infosys using PySpark and dimensional modeling — replacing batch workflows that introduced hours of latency</div>
       </div>
+
       <div class="metric-cell">
         <div class="metric-accent sky-bar"></div>
         <div class="metric-num sky-num">20</div>
-        <div class="metric-label">Countries Onboarded</div>
-        <div class="metric-sub">Global Commercial Data Lake — competitor and distributor datasets standardised and made comparable across 20 markets</div>
+        <div class="metric-ownership" style="color: var(--sky-d);"><span class="ownership-dot" style="background: var(--sky);"></span>Directly onboarded</div>
+        <div class="metric-label">Countries in Data Lake</div>
+        <div class="metric-sub">Translated business requirements into standardised data structures for competitor and distributor datasets across 20 markets</div>
       </div>
+
       <div class="metric-cell">
         <div class="metric-accent water-bar"></div>
-        <div class="metric-num water-num">3</div>
-        <div class="metric-label">Global Regions</div>
-        <div class="metric-sub">APAC · LATAM · EMEA — cross-regional data templates enabling consistent metric computation and country comparability</div>
+        <div class="metric-num water-num">100%</div>
+        <div class="metric-ownership" style="color: var(--water-d);"><span class="ownership-dot" style="background: var(--water);"></span>Replaced</div>
+        <div class="metric-label">Manual Reporting Eliminated</div>
+        <div class="metric-sub">Automated every analytics reporting workflow I inherited — with documented transformation logic that any analyst can trust and extend</div>
       </div>
+
       <div class="metric-cell">
         <div class="metric-accent stone-bar"></div>
-        <div class="metric-num" style="color: var(--stone);">Zero</div>
-        <div class="metric-label">Manual Reporting Remaining</div>
-        <div class="metric-sub">Every analytics workflow I touch becomes automated, documented, and reproducible — no institutional knowledge dependencies</div>
+        <div class="metric-num" style="color: var(--stone);">3</div>
+        <div class="metric-ownership" style="color: var(--stone);"><span class="ownership-dot" style="background: var(--stone);"></span>Served across</div>
+        <div class="metric-label">Global Regions</div>
+        <div class="metric-sub">Built cross-regional data templates enabling consistent KPI computation and country comparability — used by teams in APAC, LATAM, and EMEA</div>
       </div>
+
     </div>
   </div>
 </section>
 
-<!-- ===== CASE STUDIES ===== -->
+<!-- CASE STUDIES -->
 <section id="casestudies">
   <div class="section-inner">
-    <p class="section-label fade-up">02 — Deep Dives</p>
-    <h2 class="section-title fade-up">Three projects that shaped my craft.</h2>
+    <p class="section-label fade-up">03 — Deep Dives</p>
+    <h2 class="section-title fade-up">Work I owned.</h2>
+    <p class="section-sub fade-up">Three projects where I held end-to-end responsibility — from architecture decisions to delivery.</p>
     <div class="section-divider fade-up"></div>
 
-    <!-- ZS Associates -->
+    <!-- ZS -->
     <div class="case-study fade-up">
       <div class="cs-top">
         <div class="cs-index">01</div>
-        <div class="cs-header-mid">
+        <div>
           <span class="cs-tag tag-sky">ZS Associates · 2020–2023</span>
-          <h3 class="cs-title">Global Commercial Data Lake:<br>500TB+ at production scale</h3>
+          <h3 class="cs-title">Architecting a global data lake:<br>ETL pipelines at 500TB+ monthly scale</h3>
           <p class="cs-subtitle">Business Technology Solutions Associate · APAC · LATAM · EMEA</p>
         </div>
         <div class="cs-kpis">
-          <div class="cs-kpi">
-            <div class="cs-kpi-num sky-num">500TB+</div>
-            <div class="cs-kpi-label">Monthly</div>
-          </div>
-          <div class="cs-kpi">
-            <div class="cs-kpi-num sky-num">+20%</div>
-            <div class="cs-kpi-label">Adoption</div>
-          </div>
+          <div class="cs-kpi"><div class="cs-kpi-num sky-num">500TB+</div><div class="cs-kpi-label">Throughput</div></div>
+          <div class="cs-kpi"><div class="cs-kpi-num sky-num">20</div><div class="cs-kpi-label">Countries</div></div>
         </div>
       </div>
       <div class="cs-body">
         <div class="cs-col">
           <p class="cs-col-label">Challenge</p>
-          <p class="cs-col-text">Global pharma clients needed a unified view of competitive and distribution performance across 20+ countries, but data lived in fragmented silos. Manual pipelines couldn't scale, anomalies slipped through, and regional teams made decisions on stale, inconsistent data.</p>
+          <p class="cs-col-text">Global pharma clients needed a unified, trustworthy view of competitive and distribution performance across 20+ countries. Data lived in fragmented, non-standardised silos. No shared schema, no validation layer, and no reliable way to compare metrics across regions — leadership was making decisions on stale, inconsistent data.</p>
         </div>
         <div class="cs-col">
-          <p class="cs-col-label">Architecture</p>
-          <p class="cs-col-text">Designed large-scale Azure-to-AWS ETL pipelines using S3, Glue, Redshift, and Lambda to ingest, validate, and transform 500TB+ monthly. Built automated anomaly detection and structured audit frameworks. Delivered self-service BI via Tableau and Power BI dashboards backed by metric-generation scripts and standardised business logic.</p>
+          <p class="cs-col-label">What I Built</p>
+          <p class="cs-col-text">
+            <strong>Designed and owned</strong> scalable Azure-to-AWS ETL pipelines using S3, Glue, Redshift, and Lambda. Built transformation scripts in Python and SQL to clean, structure, and prepare data for analytics. Implemented automated anomaly detection, validation checks, and business transformation logic to enforce data quality at every layer. Architected global data templates for consistent metric computation and built the backend metric-generation layer powering the Global Commercial Data Lake Adoption Dashboard.
+          </p>
           <div class="tech-pills">
             <span class="pill pill-sky">AWS S3</span>
             <span class="pill pill-sky">Glue</span>
@@ -700,11 +604,12 @@
             <span class="pill pill-stone">Python</span>
             <span class="pill pill-stone">SQL</span>
             <span class="pill pill-earth">Tableau</span>
+            <span class="pill pill-earth">Power BI</span>
           </div>
         </div>
         <div class="cs-col">
-          <p class="cs-col-label">Impact</p>
-          <p class="cs-col-text">Pricing performance models across three continents drove a 20% increase in product adoption. Leadership gained real-time dashboards with zero manual intervention. The Global Commercial Data Lake went live across 20 country affiliates — on a framework designed to absorb new markets without architectural rework.</p>
+          <p class="cs-col-label">Outcome</p>
+          <p class="cs-col-text">The pipeline went live across 20 country affiliates on a framework designed to absorb new markets without architectural rework. Pricing models I built contributed to a <strong>20% uplift in product adoption</strong> for client brands. Leadership moved from manual, static reports to real-time self-service dashboards — with zero manual reporting remaining in the workflows I owned.</p>
         </div>
       </div>
     </div>
@@ -713,30 +618,24 @@
     <div class="case-study fade-up">
       <div class="cs-top">
         <div class="cs-index">02</div>
-        <div class="cs-header-mid">
+        <div>
           <span class="cs-tag tag-water">Infosys · 2019–2020</span>
-          <h3 class="cs-title">Data mesh architecture:<br>3× real-time pipeline performance</h3>
+          <h3 class="cs-title">Real-time pipeline architecture:<br>3× performance, zero manual reporting</h3>
           <p class="cs-subtitle">Systems Engineer · Enterprise Analytics &amp; BI</p>
         </div>
         <div class="cs-kpis">
-          <div class="cs-kpi">
-            <div class="cs-kpi-num water-num">3×</div>
-            <div class="cs-kpi-label">Performance</div>
-          </div>
-          <div class="cs-kpi">
-            <div class="cs-kpi-num water-num">100%</div>
-            <div class="cs-kpi-label">Automated</div>
-          </div>
+          <div class="cs-kpi"><div class="cs-kpi-num water-num">3×</div><div class="cs-kpi-label">Performance</div></div>
+          <div class="cs-kpi"><div class="cs-kpi-num water-num">100%</div><div class="cs-kpi-label">Automated</div></div>
         </div>
       </div>
       <div class="cs-body">
         <div class="cs-col">
           <p class="cs-col-label">Challenge</p>
-          <p class="cs-col-text">Merchant, marketing, and pricing teams operated from disconnected analytics workflows with no shared metadata layer. KPI definitions drifted between teams, trust in reporting was eroding, and the absence of real-time pipelines meant business decisions lagged operational reality by hours — sometimes days.</p>
+          <p class="cs-col-text">Merchant, marketing, and pricing teams worked from disconnected workflows with no shared metadata layer. KPI definitions drifted between teams, trust in data was eroding, and batch pipelines introduced hours of latency — decisions lagged far behind operational reality.</p>
         </div>
         <div class="cs-col">
-          <p class="cs-col-label">Approach</p>
-          <p class="cs-col-text">Implemented dimensional modeling and real-time pipeline architectures using PySpark and AWS, achieving a 3× performance boost. Introduced A/B testing frameworks and statistical validation layers. Built metadata management workflows and centralised business rule documentation — creating a shared analytics language across teams.</p>
+          <p class="cs-col-label">What I Built</p>
+          <p class="cs-col-text"><strong>Delivered</strong> real-time data architecture using PySpark and AWS, applying dimensional modeling to replace slow batch workflows and achieve a 3× performance gain. Built statistical testing and A/B frameworks for KPI tracking. Owned metadata management workflows and business rule documentation — creating a shared analytics language and eliminating KPI drift across departments.</p>
           <div class="tech-pills">
             <span class="pill pill-water">PySpark</span>
             <span class="pill pill-sky">AWS</span>
@@ -744,160 +643,175 @@
             <span class="pill pill-earth">Tableau</span>
             <span class="pill pill-stone">SQL</span>
             <span class="pill pill-stone">A/B Testing</span>
+            <span class="pill pill-stone">Dimensional Modeling</span>
           </div>
         </div>
         <div class="cs-col">
           <p class="cs-col-label">Outcome</p>
-          <p class="cs-col-text">Automated dashboards replaced all manual reporting. Documented transformation logic and validation frameworks created lasting reproducibility — any analyst could trust and extend the models without institutional knowledge dependencies. Real-time visibility for the first time across all departments.</p>
+          <p class="cs-col-text">All manual reporting workflows replaced with automated dashboards. Documented transformation logic gave every team reproducible, trustworthy data — without relying on institutional knowledge. Real-time visibility established for the first time across merchant, marketing, and pricing functions.</p>
         </div>
       </div>
     </div>
 
-    <!-- Masters Project -->
+    <!-- Masters -->
     <div class="case-study fade-up">
       <div class="cs-top">
         <div class="cs-index">03</div>
-        <div class="cs-header-mid">
+        <div>
           <span class="cs-tag tag-earth">Northeastern University · 2023–2025</span>
-          <h3 class="cs-title">ML-driven analytics:<br>health-tech at the edge of prediction</h3>
-          <p class="cs-subtitle">M.S. Data Analytics Engineering · Capstone Research</p>
+          <h3 class="cs-title">ML pipeline engineering:<br>health-tech applied research</h3>
+          <p class="cs-subtitle">M.S. Data Analytics Engineering · Capstone</p>
         </div>
         <div class="cs-kpis">
-          <div class="cs-kpi">
-            <div class="cs-kpi-num earth-num">ML</div>
-            <div class="cs-kpi-label">Classification</div>
-          </div>
-          <div class="cs-kpi">
-            <div class="cs-kpi-num earth-num">TS</div>
-            <div class="cs-kpi-label">Time series</div>
-          </div>
+          <div class="cs-kpi"><div class="cs-kpi-num earth-num">ML</div><div class="cs-kpi-label">Pipelines</div></div>
+          <div class="cs-kpi"><div class="cs-kpi-num earth-num">GCP</div><div class="cs-kpi-label">Platform</div></div>
         </div>
       </div>
       <div class="cs-body">
         <div class="cs-col">
-          <p class="cs-col-label">Problem Space</p>
-          <p class="cs-col-text">Healthcare analytics sits at a uniquely high-stakes intersection: noisy, high-dimensional patient data meets the demand for interpretable, actionable predictions. The challenge was building models that surfaced clinically meaningful signals — on infrastructure that could scale to real-world deployment constraints.</p>
+          <p class="cs-col-label">Context</p>
+          <p class="cs-col-text">Applied ML research on health datasets — where the cost of a bad model isn't a missed KPI, it's a missed signal in patient outcomes. The engineering challenge: build classification and time series pipelines that are interpretable, validated, and production-ready — not just notebook experiments.</p>
         </div>
         <div class="cs-col">
-          <p class="cs-col-label">Engineering Approach</p>
-          <p class="cs-col-text">Applied classification, clustering, and time series analysis to health datasets, integrating predictive modeling pipelines built in Python and R. Leveraged dbt for transformation modeling and Airflow for orchestration — treating the research problem like a production pipeline, not a notebook exercise.</p>
+          <p class="cs-col-label">What I Built</p>
+          <p class="cs-col-text"><strong>Designed and owned</strong> end-to-end ML pipelines in Python and R — classification, clustering, and time series analysis on high-dimensional health datasets. Used dbt for data modeling and Airflow for orchestration. Treated the research environment like a production system: schema-first design, validated transformations, and reproducible outputs from day one.</p>
           <div class="tech-pills">
             <span class="pill pill-stone">Python</span>
             <span class="pill pill-stone">R</span>
             <span class="pill pill-water">dbt</span>
             <span class="pill pill-water">Airflow</span>
             <span class="pill pill-sky">GCP</span>
-            <span class="pill pill-earth">Clustering</span>
+            <span class="pill pill-earth">Classification</span>
+            <span class="pill pill-earth">Time Series</span>
           </div>
         </div>
         <div class="cs-col">
-          <p class="cs-col-label">The Lesson</p>
-          <p class="cs-col-text">Health-tech is where the cost of a wrong prediction is measured in outcomes, not revenue. This project sharpened one instinct that now informs every pipeline I build: validation isn't a step you run at the end — it's an architecture decision you make at the start.</p>
+          <p class="cs-col-label">The Takeaway</p>
+          <p class="cs-col-text">This project reinforced one principle I now apply to every pipeline: <strong>validation isn't a final step — it's an architecture decision</strong>. The data quality frameworks I built at ZS and Infosys started here. High-stakes data environments teach you to build defensively, document thoroughly, and never trust a metric you didn't verify.</p>
         </div>
+      </div>
+    </div>
+
+    <!-- Walmart -->
+    <div class="walmart-card fade-up">
+      <div class="walmart-header">
+        <div>
+          <span class="cs-tag tag-earth" style="margin-bottom: 0.5rem;">Walmart Canada · April 2024 – Present</span>
+          <div class="walmart-title">Operational data &amp; retail analytics — held full-time alongside M.S. completion</div>
+          <div class="walmart-subtitle">Customer Service Manager · Multi-department operations · Part-time → Full-time</div>
+        </div>
+        <p class="walmart-note">Taken on part-time during my master's and converted to full-time upon graduation — sustaining myself financially while actively transitioning into a senior data engineering role. The operational exposure has directly sharpened my understanding of retail data, supply chain KPIs, and real-world decision-making at scale.</p>
+      </div>
+      <div class="walmart-body">
+        <ul class="walmart-bullets">
+          <li>Tracked and interpreted <strong>store-level KPIs</strong> — pricing accuracy, product availability, and promotional compliance — translating operational data into daily insights for store leadership</li>
+          <li>Supported supply chain performance monitoring by identifying inventory trends and surfacing data-driven recommendations that improved product availability and reduced stockout occurrences</li>
+          <li>Coordinated cross-functional feedback loops across departments, contributing to measurable improvements in operational cycle times and process consistency</li>
+        </ul>
+        <p style="margin-top: 1.2rem; font-size: 12px; color: var(--text3); font-style: italic; font-weight: 300;">
+          Actively pursuing full-time Data Engineer roles — available immediately upon offer.
+        </p>
       </div>
     </div>
 
   </div>
 </section>
 
-<!-- ===== TECH STACK ===== -->
+<!-- TECH STACK -->
 <section id="techstack">
   <div class="section-inner">
-    <p class="section-label fade-up">03 — Stack</p>
+    <p class="section-label fade-up">04 — Stack</p>
     <h2 class="section-title fade-up">Tools I trust at production scale.</h2>
     <div class="section-divider fade-up"></div>
     <div class="stack-grid fade-up">
-
       <div class="stack-cat">
         <div class="stack-cat-header">
           <div class="stack-cat-stripe" style="background: var(--sky);"></div>
           <span class="stack-cat-name" style="color: var(--sky-d);">Cloud Platforms</span>
         </div>
         <div class="stack-items">
-          <span class="stack-item" style="--h: var(--sky);">AWS</span>
-          <span class="stack-item">S3</span>
-          <span class="stack-item">Redshift</span>
-          <span class="stack-item">Glue</span>
-          <span class="stack-item">Lambda</span>
-          <span class="stack-item">EC2</span>
-          <span class="stack-item">DynamoDB</span>
-          <span class="stack-item">Azure</span>
-          <span class="stack-item">GCP</span>
-          <span class="stack-item">Databricks</span>
+          <span class="stack-item">AWS</span><span class="stack-item">S3</span><span class="stack-item">Redshift</span>
+          <span class="stack-item">Glue</span><span class="stack-item">Lambda</span><span class="stack-item">EC2</span>
+          <span class="stack-item">DynamoDB</span><span class="stack-item">Azure</span>
+          <span class="stack-item">GCP</span><span class="stack-item">Databricks</span>
         </div>
       </div>
-
       <div class="stack-cat">
         <div class="stack-cat-header">
           <div class="stack-cat-stripe" style="background: var(--water);"></div>
           <span class="stack-cat-name" style="color: var(--water-d);">Processing &amp; Big Data</span>
         </div>
         <div class="stack-items">
-          <span class="stack-item">PySpark</span>
-          <span class="stack-item">Apache Spark</span>
-          <span class="stack-item">Kafka</span>
-          <span class="stack-item">Hadoop</span>
-          <span class="stack-item">Hive</span>
-          <span class="stack-item">Python</span>
-          <span class="stack-item">SQL</span>
-          <span class="stack-item">R</span>
+          <span class="stack-item">Python</span><span class="stack-item">SQL</span><span class="stack-item">PySpark</span>
+          <span class="stack-item">Apache Spark</span><span class="stack-item">Kafka</span>
+          <span class="stack-item">Hadoop</span><span class="stack-item">Hive</span><span class="stack-item">R</span>
         </div>
       </div>
-
       <div class="stack-cat">
         <div class="stack-cat-header">
           <div class="stack-cat-stripe" style="background: var(--earth);"></div>
           <span class="stack-cat-name" style="color: var(--earth-d);">Orchestration &amp; Modeling</span>
         </div>
         <div class="stack-items">
-          <span class="stack-item">Apache Airflow</span>
-          <span class="stack-item">dbt</span>
-          <span class="stack-item">Git</span>
-          <span class="stack-item">PostgreSQL</span>
-          <span class="stack-item">MySQL</span>
-          <span class="stack-item">MS SQL Server</span>
-          <span class="stack-item">NoSQL</span>
-          <span class="stack-item">Dimensional Modeling</span>
+          <span class="stack-item">Apache Airflow</span><span class="stack-item">dbt</span>
+          <span class="stack-item">Dimensional Modeling</span><span class="stack-item">Schema Design</span>
+          <span class="stack-item">Data Lake Design</span><span class="stack-item">Batch Processing</span>
+          <span class="stack-item">Streaming</span><span class="stack-item">Git</span>
         </div>
       </div>
-
       <div class="stack-cat">
         <div class="stack-cat-header">
           <div class="stack-cat-stripe" style="background: var(--stone);"></div>
-          <span class="stack-cat-name" style="color: var(--stone);">Visualisation &amp; Analytics</span>
+          <span class="stack-cat-name" style="color: var(--stone);">Databases &amp; BI</span>
         </div>
         <div class="stack-items">
-          <span class="stack-item">Tableau</span>
-          <span class="stack-item">Power BI</span>
-          <span class="stack-item">Time Series Analysis</span>
-          <span class="stack-item">Predictive Modeling</span>
-          <span class="stack-item">A/B Testing</span>
-          <span class="stack-item">Root Cause Analysis</span>
-          <span class="stack-item">Data Governance</span>
-          <span class="stack-item">Matlab</span>
+          <span class="stack-item">PostgreSQL</span><span class="stack-item">MySQL</span>
+          <span class="stack-item">MS SQL Server</span><span class="stack-item">NoSQL</span>
+          <span class="stack-item">Tableau</span><span class="stack-item">Power BI</span>
+          <span class="stack-item">Data Governance</span><span class="stack-item">Data Warehousing</span>
         </div>
       </div>
+    </div>
+  </div>
+</section>
 
+<!-- ATS KEYWORDS -->
+<section id="keywords" style="background: var(--bg2); padding: 4rem 3.5rem;">
+  <div class="section-inner">
+    <p class="section-label fade-up">Key Competencies</p>
+    <div class="section-divider fade-up"></div>
+    <div class="kw-grid fade-up">
+      <span class="kw-tag">ETL / ELT Pipelines</span>
+      <span class="kw-tag">Data Pipeline Architecture</span>
+      <span class="kw-tag">Batch Processing</span>
+      <span class="kw-tag">Streaming Data</span>
+      <span class="kw-tag">Data Lake Design</span>
+      <span class="kw-tag">Data Warehouse Design</span>
+      <span class="kw-tag">Schema Design</span>
+      <span class="kw-tag">Dimensional Modeling</span>
+      <span class="kw-tag">Data Orchestration</span>
+      <span class="kw-tag">Data Quality Frameworks</span>
+      <span class="kw-tag">Anomaly Detection</span>
+      <span class="kw-tag">Root Cause Analysis</span>
+      <span class="kw-tag">Self-Service BI</span>
+      <span class="kw-tag">Data Governance</span>
+      <span class="kw-tag">Predictive Modeling</span>
+      <span class="kw-tag">A/B Testing</span>
+      <span class="kw-tag">Time Series Analysis</span>
+      <span class="kw-tag">Cross-Regional Analytics</span>
+      <span class="kw-tag">Agile Delivery</span>
+      <span class="kw-tag">Stakeholder Management</span>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="footer-l">© 2025 Harvineet Singh · Vancouver, BC · harvineetghai@gmail.com</div>
+  <div class="footer-l">© 2025 Harvineet Singh · Vancouver, BC · harvineetsghai@gmail.com</div>
   <div class="footer-links">
     <a href="https://linkedin.com/in/harvineetsingh" target="_blank">LinkedIn</a>
-    <a href="mailto:harvineetghai@gmail.com">Email</a>
+    <a href="mailto:harvineetsghai@gmail.com">Email</a>
     <a href="tel:6723385229">672-338-5229</a>
   </div>
 </footer>
-
-<script>
-const obs = new IntersectionObserver((entries) => {
-  entries.forEach((e, i) => {
-    if (e.isIntersecting) setTimeout(() => e.target.classList.add('visible'), i * 70);
-  });
-}, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
-document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
-</script>
 </body>
 </html>
